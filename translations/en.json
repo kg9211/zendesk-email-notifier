@@ -1,0 +1,8 @@
+{
+  "app": {
+    "name": "Email Assignment Sound Prototype",
+    "short_description": "Prototype sound for first observed email assignment.",
+    "long_description": "Background ticket.saved listener with local duplicate protection and console diagnostics.",
+    "installation_instructions": "See the included Ukrainian README. Browser autoplay and event delivery must be tested."
+  }
+}

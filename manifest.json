@@ -1,0 +1,10 @@
+{
+  "name": "Email Assignment Sound Prototype",
+  "author": { "name": "Private App", "email": "admin@example.invalid", "url": "https://developer.zendesk.com/" },
+  "defaultLocale": "en",
+  "version": "0.4.0",
+  "frameworkVersion": "2.0",
+  "private": true,
+  "singleInstall": true,
+  "location": { "support": { "background": "assets/iframe.html" } }
+}
